@@ -1,29 +1,31 @@
 # Alianzas Estratégicas y Socios Auspiciantes — Mi Barrio Market
 
 **Contacto comercial:** [contacto@betograf.cl](mailto:contacto@betograf.cl)  
-**Plataforma:** [https://mibarrio.betograf.cl](https://mibarrio.betograf.cl)
+**Plataforma en vivo:** [https://mibarrio.betograf.cl](https://mibarrio.betograf.cl)
 
 ---
 
 ## Por qué auspiciar en Mi Barrio Market
 
-Tu marca aparece en el momento exacto en que los vecinos buscan qué comprar hoy cerca de su casa, en un entorno limpio, confiable y asociado al apoyo real a las pymes de barrio.
+Tu marca aparece en el momento exacto de intención de compra —cuando los vecinos abren el mapa buscando qué comprar o qué servicio contratar hoy cerca de su casa— dentro de un entorno limpio, confiable y asociado al impulso real de las pymes y el comercio de barrio en Chile.
 
 ---
 
 ## Espacios Disponibles para Marcas y Socios
 
-| Categoría | Visibilidad | Ideal para |
-|---|---|---|
-| **Auspiciador Oficial** | Presencia destacada en el explorador principal del barrio + etiqueta *Auspiciador Oficial* + enlace directo y reporte mensual de clics. | Bancos, fintechs, telecomunicaciones, marcas de consumo masivo. |
-| **Socio del Barrio** | Tarjeta nativa integrada en el Radar de Cuadras + enlace a promoción o beneficio para vecinos. | Distribuidoras, mayoristas, empresas de gas, servicios locales. |
-| **Marca Aliada** | Campañas estacionales (Fiestas Patrias, Navidad, Vuelta a Clases) y co-branding en comunicaciones. | Marcas de alimentos, bebidas y proveedores del canal tradicional. |
+| Categoría | Visibilidad y Formato | Ideal para |
+| :--- | :--- | :--- |
+| **Auspiciador Oficial** | Presencia destacada en el **carrusel continuo de Socios Auspiciantes** en el explorador principal del barrio + insignia *Auspiciador Oficial* + enlace directo y reporte mensual de alcance y clics. | Bancos, fintechs, medios de pago, telecomunicaciones y marcas de consumo masivo. |
+| **Socio del Barrio** | Espacio integrado dentro del Radar de Cuadras + enlace directo a campañas, promociones o beneficios exclusivos para vecinos y almaceneros. | Distribuidoras, mayoristas, empresas de gas, aseguradoras y servicios locales. |
+| **Marca Aliada de Temporada** | Campañas estacionales de alto tráfico (Fiestas Patrias, Navidad, Vuelta a Clases, Cyber de Barrio) y co-branding en comunicaciones oficiales. | Marcas de alimentos, bebidas, mascotas y proveedores del canal tradicional. |
 
 ---
 
-## Beneficios para Auspiciadores
-- **Impacto social positivo comprobable:** tu marca se asocia directamente al fortalecimiento del comercio local chileno.
-- **Formato nativo no invasivo:** integrado armónicamente con el diseño de la app (sin pop-ups molestos).
-- **Métricas transparentes:** seguimiento directo de clics y tráfico generado hacia tu sitio o campaña.
+## Beneficios Clave para Auspiciadores
 
-Para recibir tarifas y disponibilidad de cupos mensuales, escríbenos a **[contacto@betograf.cl](mailto:contacto@betograf.cl)**.
+- **Impacto social positivo comprobable:** posiciona tu marca apoyando directamente a los negocios locales y a la economía circular de cada comuna.
+- **Exposición continua y elegante:** formato nativo tipo carrusel fluido integrado con el diseño de la app (sin pop-ups invasivos que generen rechazo).
+- **Doble audiencia de alto valor:** conecta simultáneamente con **vecinos compradores** y con **dueños de comercios** en todo Chile.
+- **Métricas claras y transparentes:** seguimiento directo de clics y tráfico generado hacia tu sitio web, landing o campaña comercial.
+
+Para recibir tarifas, disponibilidad de cupos mensuales o armar una alianza a medida, escríbenos a **[contacto@betograf.cl](mailto:contacto@betograf.cl)**.
